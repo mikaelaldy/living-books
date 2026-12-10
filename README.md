@@ -2,7 +2,7 @@
 
 Whole classic books as living paper pop-ups. [Beam](https://developers.reflection.ai/) reads each complete book, designs every character as a jointed paper puppet, paints each page's world in code, stages the scene against the words, and fixes what its checking tools report. Every step goes through tool calls.
 
-**▶ Try it: [living-books.mikacend.xyz](https://living-books.mikacend.xyz)** · [Hugging Face Space](https://huggingface.co/spaces/0xmika/living-books) · [Data and transcripts](https://huggingface.co/datasets/0xmika/living-books-data) · [80-second video](https://huggingface.co/spaces/0xmika/living-books/resolve/main/demo.mp4)
+**▶ Try it: [0xmika-living-books.static.hf.space](https://0xmika-living-books.static.hf.space/)** · [Hugging Face Space](https://huggingface.co/spaces/0xmika/living-books) · [Data and transcripts](https://huggingface.co/datasets/0xmika/living-books-data) · [80-second video](https://huggingface.co/spaces/0xmika/living-books/resolve/main/demo.mp4)
 
 ![How Beam makes a page: read the book, paint layers, stage puppets, check and fix, pop-up](docs/how.gif)
 
@@ -19,7 +19,7 @@ Whole classic books as living paper pop-ups. [Beam](https://developers.reflectio
 
 ## 1. Try it (nothing to install)
 
-Open **[living-books.mikacend.xyz](https://living-books.mikacend.xyz)** on a phone or computer.
+Open **[0xmika-living-books.static.hf.space](https://0xmika-living-books.static.hf.space/)** on a phone or computer.
 
 - Pick a book, then swipe or use the arrow keys to turn pages. Tilt the phone or move the mouse to look into the pop-up.
 - Tap the **ⓘ** button on any page to see the real tool calls Beam made for that page.
